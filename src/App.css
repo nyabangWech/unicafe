@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.event-lesson {
+  padding: 40px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.good {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.neutral {
+  background-color: #FFC107;
+  color: white;
+}
+
+.bad {
+  background-color: #F44336;
+  color: white;
+}
+
+.statistics-container {
+  margin-top: 30px;
+}
+
+.statistics-text {
+  display: flex;
+  gap: 30px;
+  font-size: 18px;
+
+}
+
+.numbers{
+  
+  gap: 30px;
+  font-size: 18px;
+
+}
+.numbers p{
+  font-weight: bold;
+}
+.statistics-text p {
+  font-weight: bold;
+}
+
+h1, h2 {
+  color: black;
+}
+.total{
+  color: blue;
+}
+.average{
+  color: #F44336;
+}
+.percentage{
+  color:#FFC107;
+}
+.vote{
+  background-color: blue;
+  color: white;
+}
+.next-anecdote{
+  background-color: green;
+  color:white ;
+}
